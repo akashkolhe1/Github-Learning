@@ -1,0 +1,5 @@
+if you use github desktop app on macbook ,
+
+in terminal run this command Once  -> to ignore .DS_Store file push automatically by default.
+
+git config --global core.excludesfile ~/.gitignore_global && echo ".DS_Store" >> ~/.gitignore_global
